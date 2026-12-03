@@ -12,7 +12,7 @@ Tick a box when you've solved a problem without looking at the answer.
 ## Week 1 · Dec 2–8 · 27 problems · Arrays, Two Pointers, Sliding Window, Stack
 
 **Arrays & Hashing**
-- [ ] 217 Contains Duplicate
+- [x] 217 Contains Duplicate
 - [ ] 242 Valid Anagram
 - [ ] 1 Two Sum
 - [ ] 49 Group Anagrams
