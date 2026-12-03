@@ -1,7 +1,7 @@
 # LeetCode – NeetCode 150, by pattern
 
 One file per problem: `<pattern>/<number>-<slug>.py`, with a comment on the approach and time/space complexity.
-Goal: all 150 in 6 weeks (Dec 2, 2026 – Jan 12, 2027), about 25 a week. See [PLAN.md](PLAN.md).
+Goal: all 150 in 6 weeks (Dec 2, 2026 – Jan 12, 2027), about 25 a week, plus 2 SQL a week. See [PLAN.md](PLAN.md).
 
 | Pattern | Done |
 |---|---|

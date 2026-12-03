@@ -2,6 +2,7 @@
 
 **Dates:** Wed Dec 2, 2026 to Tue Jan 12, 2027
 **Pace:** about 25 problems a week, or about 4 a day for 6 days, plus 1 day a week to review problems you got stuck on.
+**SQL:** 2 problems a week from LeetCode's SQL 50 study plan, 12 in total, starting easy and ending with window functions. Save them in `sql/`.
 **Rule:** spend at most 25 minutes stuck on a problem. Then read the solution, write it yourself from memory, and mark it 🔁 to redo on the review day.
 
 Tick a box when you've solved a problem without looking at the answer.
@@ -45,6 +46,10 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 853 Car Fleet
 - [ ] 84 Largest Rectangle in Histogram
 
+**SQL** (SELECT, WHERE)
+- [ ] 1757 Recyclable and Low Fat Products
+- [ ] 584 Find Customer Referee
+
 ## Week 2 · Dec 9–15 · 25 problems · Binary Search, Linked List, Heap
 
 **Binary Search**
@@ -78,6 +83,10 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 355 Design Twitter
 - [ ] 295 Find Median from Data Stream
 
+**SQL** (JOINs)
+- [ ] 1378 Replace Employee ID With the Unique Identifier
+- [ ] 1581 Customer Who Visited but Did Not Make Any Transactions
+
 ## Week 3 · Dec 16–22 · 24 problems · Trees, Tries, Intervals
 
 **Trees**
@@ -110,6 +119,10 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 253 Meeting Rooms II
 - [ ] 1851 Minimum Interval to Include Each Query
 
+**SQL** (self-joins, dates)
+- [ ] 197 Rising Temperature
+- [ ] 1661 Average Time of Process per Machine
+
 ## Week 4 · Dec 23–29 · 22 problems · Backtracking, Graphs (holiday week, so it's lighter)
 
 **Backtracking**
@@ -137,6 +150,10 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 323 Number of Connected Components
 - [ ] 261 Graph Valid Tree
 - [ ] 127 Word Ladder
+
+**SQL** (GROUP BY, HAVING)
+- [ ] 570 Managers with at Least 5 Direct Reports
+- [ ] 1934 Confirmation Rate
 
 ## Week 5 · Dec 30–Jan 5 · 26 problems · Advanced Graphs, 1-D DP, Greedy
 
@@ -172,6 +189,10 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 763 Partition Labels
 - [ ] 678 Valid Parenthesis String
 
+**SQL** (aggregates, CASE WHEN)
+- [ ] 1193 Monthly Transactions I
+- [ ] 1174 Immediate Food Delivery II
+
 ## Week 6 · Jan 6–12 · 26 problems · 2-D DP, Math & Geometry, Bit Manipulation
 
 **2-D Dynamic Programming**
@@ -205,3 +226,7 @@ Tick a box when you've solved a problem without looking at the answer.
 - [ ] 268 Missing Number
 - [ ] 371 Sum of Two Integers
 - [ ] 7 Reverse Integer
+
+**SQL** (subqueries, window functions)
+- [ ] 176 Second Highest Salary
+- [ ] 185 Department Top Three Salaries
